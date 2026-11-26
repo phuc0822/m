@@ -1,0 +1,18 @@
+#EXTM3U url-tvg="https://cdn.jsdelivr.net/gh/BurningC4/Chinese-IPTV@master/guide.xml"
+
+#EXTINF:-1 group-title="China" tvg-logo="https://dl.dropboxusercontent.com/s/18plqpdfjn1oghy/hihi",CCTV1 (HK)
+http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+#EXTINF:-1 tvg-id="cgtn" group-title="China" tvg-logo="https://dl.dropboxusercontent.com/scl/fi/nn72p3l4gp94y3gy7wjnz/cgtn.webp?rlkey=0h15fw2yhjwomf2pjvrvq1ric",CGTN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36
+https://english-livetx.cgtn.com/hls/yypdyyctzb/playlist.m3u8
+#EXTINF:-1 group-title="China" tvg-logo="https://dl.dropboxusercontent.com/s/jn0raimaz683lx1/hihi",CGTN DOCUMENTARY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36
+https://english-livetx.cgtn.com/hls/yypdjlctzb/playlist.m3u8
+#EXTINF:-1 tvg-id="cctv4" group-title="NoFree|🌏|Quốc tế" tvg-logo="https://dl.dropboxusercontent.com/s/1i0ktl6omaw1spk/hihi",CCTV4
+http://203.154.243.88:899/CCTV4?u=hh:p=hh@1234
+#EXTINF:-1 group-title="China" tvg-logo="https://dl.dropboxusercontent.com/scl/fi/nn72p3l4gp94y3gy7wjnz/cgtn.webp?rlkey=0h15fw2yhjwomf2pjvrvq1ric",CGTN CHINA TRAVEL
+https://ml-pull-hwc.myco.io/CGTN5/hls/index.m3u8
+#EXTINF:-1 group-title="China" tvg-logo="https://dl.dropboxusercontent.com/scl/fi/nn72p3l4gp94y3gy7wjnz/cgtn.webp?rlkey=0h15fw2yhjwomf2pjvrvq1ric",CGTN DISCOVERING CHINA
+https://ml-pull-hwc.myco.io/CGTN/hls/index.m3u8
+#EXTINF:-1 group-title="China" tvg-logo="https://dl.dropboxusercontent.com/scl/fi/nn72p3l4gp94y3gy7wjnz/cgtn.webp?rlkey=0h15fw2yhjwomf2pjvrvq1ric",CGTN GLOBAL BIZ
+https://ml-pull-hwc.myco.io/CGTN6/hls/index.m3u8
